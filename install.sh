@@ -48,7 +48,7 @@ command -v python3 >/dev/null || { warn "python3 is required"; exit 1; }
 command -v rsync >/dev/null || { warn "rsync is required (sudo apt install rsync)"; exit 1; }
 python3 -c 'import gi, cairo, numpy, PIL' 2>/dev/null || warn "Python modules missing: run ./install.sh --deps (or see README)"
 [ "${XDG_SESSION_TYPE:-x11}" = x11 ] || warn "This is not an X11 session: the widgets need X11 (Wayland is not supported)."
-case "${XDG_CURRENT_DESKTOP:-}" in *Cinnamon*|*X-Cinnamon*|"") ;; *) warn "Made for Cinnamon: on ${XDG_CURRENT_DESKTOP} the widgets run, but wallpaper and desktop theming may not apply." ;; esac
+case "${XDG_CURRENT_DESKTOP:-}" in *Cinnamon*|*X-Cinnamon*|"") ;; *) warn "Not Cinnamon (${XDG_CURRENT_DESKTOP}): the widgets and themes work; the wallpaper and the rest of the desktop are not themed (see README)." ;; esac
 
 # ---- code
 mkdir -p "$SHARE"

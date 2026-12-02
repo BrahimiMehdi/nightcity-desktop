@@ -1,6 +1,6 @@
 # Night City desktop widgets
 
-Animated, themeable desktop widgets for **Linux Mint / Cinnamon on X11**: a cyberpunk HUD, an
+Animated, themeable desktop widgets for **Linux on X11** (best on Cinnamon): a cyberpunk HUD, an
 ASCII-art terminal with a GitHub view, a radio, a music deck, an AI usage meter, and 30+ themes
 you can switch live, or make yourself in the built-in Theme Studio.
 
@@ -29,11 +29,19 @@ you can switch live, or make yourself in the built-in Theme Studio.
 
 ## Requirements
 
-- Linux Mint (Cinnamon) or another Debian/Ubuntu-based distro with Cinnamon, on **X11**.
-  Other X11 desktops run the widgets, but wallpaper and desktop theming are Cinnamon-only.
-  Wayland is not supported.
-- Python 3 with GTK 3 (PyGObject), cairo, numpy and Pillow; GStreamer for the radio; Conky for
-  the HUD; cava for the visualiser. `./install.sh --deps` installs all of these with apt.
+- An **X11 session**. Wayland is not supported: the widgets place and pin their own windows on
+  the desktop, which Wayland does not allow.
+- Any X11 desktop runs the widgets, the HUD, the themes and the Theme Studio (XFCE, MATE, KDE on
+  X11, i3…). **Cinnamon** adds the rest: the theme's wallpaper is set for you, and the top bar,
+  Alt-Tab, menus, window frames and notifications are themed to match. On other desktops, set
+  the wallpaper yourself (the composed image is in `~/.cache/nightcity/wallpapers/`).
+- Python 3 with GTK 3 (PyGObject), cairo, numpy and Pillow; Wnck 3; GStreamer for the radio;
+  Conky for the HUD; cava for the visualiser.
+  - Debian, Ubuntu, Mint: `./install.sh --deps` installs all of these with apt.
+  - Fedora (Cinnamon spin or another X11 session): install them with dnf first, roughly
+    `python3-gobject python3-cairo python3-numpy python3-pillow gtk3 libwnck3
+    gstreamer1-plugins-good gstreamer1-plugins-bad-free conky cava xrandr pulseaudio-utils
+    playerctl rsync`, then run `./install.sh`.
 - Optional: `gh` (GitHub view), `ddcutil` (monitor brightness sliders), `ffmpeg` (video clips),
   an NVIDIA GPU for the GPU readout.
 
@@ -45,7 +53,7 @@ cd nightcity-desktop
 ./install.sh --deps
 ```
 
-That installs everything for your user (no system files except the apt packages), adds the
+That installs everything for your user (no system files except the packages), adds the
 themes, applies the Cyberpunk theme and starts the widgets. They start again at every login.
 Run `./install.sh` again to update; your settings and your own themes are kept.
 
