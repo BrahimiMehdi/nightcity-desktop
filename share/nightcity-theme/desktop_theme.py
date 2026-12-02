@@ -228,6 +228,10 @@ def build(t):
 def activate(t):
     """Point Cinnamon, GTK and the panel menu icon at the preset's theme."""
     from gi.repository import Gio, GLib
+    from wallpaper import has_schema
+    if not all(has_schema(s) for s in ('org.cinnamon.theme', 'org.cinnamon.desktop.interface',
+                                       'org.cinnamon.desktop.wm.preferences')):
+        return                                   # not Cinnamon: the widgets are themed, the desktop is left alone
     out = build(t)
     shell = Gio.Settings.new('org.cinnamon.theme')
     reread = out.get('rebuilt') and shell.get_string('name') == out['shell']

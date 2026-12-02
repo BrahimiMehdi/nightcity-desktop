@@ -141,9 +141,22 @@ def compose(theme):
     return target
 
 
-def set_wallpaper(path, spanned=True):
+def has_schema(schema):
+    """True when this desktop has the settings schema. (Gio.Settings.new on a missing schema
+    aborts the whole process instead of raising, so ask first.)"""
     from gi.repository import Gio
+    source = Gio.SettingsSchemaSource.get_default()
+    return bool(source and source.lookup(schema, True))
+
+
+def set_wallpaper(path, spanned=True):
+    """Show the wallpaper on Cinnamon. Elsewhere the composed image stays in the cache for you
+    to set with your desktop's own tool; returns False then."""
+    from gi.repository import Gio
+    if not has_schema('org.cinnamon.desktop.background'):
+        return False
     settings=Gio.Settings.new('org.cinnamon.desktop.background')
     settings.set_string('picture-options','spanned' if spanned else 'zoom')
     settings.set_string('picture-uri',Path(path).resolve(strict=True).as_uri())
     Gio.Settings.sync()
+    return True

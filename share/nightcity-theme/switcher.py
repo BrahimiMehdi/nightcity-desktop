@@ -45,7 +45,8 @@ def apply(t, vibe=None, wallpaper=True):
         pass                                    # a mode switch keeps whatever is on the screens
     elif t.get('auto_wallpaper', True):
         prepared = compose(t)
-        set_wallpaper(prepared)
+        if not set_wallpaper(prepared):          # not Cinnamon: hand over the image instead
+            print('Wallpaper ready: %s (set it with your desktop\'s wallpaper tool)' % prepared)
     elif t.get('wallpaper'):
         set_wallpaper(Path(t['wallpaper']).expanduser(), spanned=False)
     lua = 'return {\n' + ',\n'.join(
