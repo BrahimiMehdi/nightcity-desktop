@@ -323,6 +323,17 @@ class Shell:
         if not proxy:
             win.connect_after('draw', self._overlay)
             self.beat = Beat(BEAT, self._live)
+            # The widget connects its own draw handler after this: catch it, so a theme change can
+            # draw the widget in both looks and wash from one to the other (nightcity_wash.py).
+            self._paint = None
+            plain = win.connect
+
+            def connect(signal, cb, *args):
+                if signal == 'draw' and self._paint is None:
+                    self._paint = (cb, args)
+                    return plain('draw', self._washed)
+                return plain(signal, cb, *args)
+            win.connect = connect
 
     # -- placement
     def apply(self, force=False):
@@ -339,8 +350,10 @@ class Shell:
             self.win.hide()
             return False
         if place != self.place and not self.proxy:
-            from nightcity_theme import SWEEP
-            SWEEP['delay'] = .45 * max(0.0, place['y'] - place.get('my', 0)) / 1920
+            try:
+                self.mon_h = next(m['h'] for m in monitors() if m['index'] == place['head'])
+            except (StopIteration, KeyError):
+                self.mon_h = 1080
         if place != self.place:
             self.place = place
             self.minimized = place['minimized']
@@ -358,8 +371,8 @@ class Shell:
 
     # -- the shared layer
     def _live(self):
-        """12 Hz: follow the music, notice the person leaving or coming back, carry the theme sweep.
-        Redraws only what changed: the border strips for the pulse, everything for dim and sweep."""
+        """12 Hz: follow the music, notice the person leaving or coming back.
+        Redraws only what changed: the corner for the pulse, everything for dimming."""
         from nightcity_kit import idle_ms
         from nightcity_theme import Theme
         if self.proxy:
@@ -378,11 +391,6 @@ class Shell:
         pulse = self.pulse + (goal - self.pulse) * .35   # eased: it breathes, it does not flicker
         changed = abs(pulse - self.pulse) > .015
         self.pulse = pulse if pulse > .01 else 0.0
-        sweep = Theme.sweep
-        sweeping = bool(sweep) and sweep[0] - .05 <= time.time() <= sweep[1] + .1
-        if sweeping or self.swept:
-            full = True
-        self.swept = sweeping
         if full:
             self.queue_draw()
         elif changed and self.active:
@@ -391,6 +399,29 @@ class Shell:
                 for r in ((self.W - 36, 0, 36, 36), (0, self.H - 36, 36, 36), (self.W - 36, self.H - 36, 36, 36)):
                     self.queue_area(*r)
         return True
+
+    def _washed(self, w, cr):
+        """The widget's own drawing; during a theme wash, drawn in both looks and mixed along the front."""
+        from nightcity_theme import Theme
+        cb, args = self._paint
+        wash = Theme.wash
+        if not wash or time.time() > wash[1] or not self.place:
+            return cb(w, cr, *args)
+        from nightcity_wash import blend, mask
+        cr.push_group()
+        cb(w, cr, *args)
+        new = cr.pop_group()
+        Theme.swap(True)
+        try:
+            cr.push_group()
+            cb(w, cr, *args)
+            old = cr.pop_group()
+        finally:
+            Theme.swap(False)
+        p = self.place
+        blend(cr, new, old, mask(self.W, self.H, p['x'] - p.get('mx', 0), p['y'] - p.get('my', 0),
+                                 time.time() - wash[0], getattr(self, 'mon_h', 1080), self.scale))
+        return False
 
     def _overlay(self, _w, cr):
         if self.minimized or self.proxy:
@@ -418,17 +449,6 @@ class Shell:
             cr.set_source_rgba(*mix(accent, rgb(t['text']), .35 * self.pulse), .9 * self.pulse)
             cr.set_line_width(2)
             cr.stroke()
-        sweep = Theme.sweep
-        if sweep and sweep[0] <= time.time() <= sweep[1]:
-            f = (time.time() - sweep[0]) / (sweep[1] - sweep[0])
-            y = f * (H + 60) - 30
-            g = cairo.LinearGradient(0, y - 30, 0, y + 4)
-            g.add_color_stop_rgba(0, *secondary, 0)
-            g.add_color_stop_rgba(.85, *secondary, .22)
-            g.add_color_stop_rgba(1, *accent, .9)
-            cr.set_source(g)
-            cr.rectangle(0, y - 30, W, 34)
-            cr.fill()
         if self.dim > 0:                         # away: the whole widget fades back into the wallpaper
             cr.set_operator(cairo.OPERATOR_DEST_OUT)
             cr.set_source_rgba(0, 0, 0, DIM * self.dim)

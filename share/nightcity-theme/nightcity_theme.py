@@ -42,12 +42,11 @@ VIBES = {
 }
 
 
-# A theme change glides instead of snapping: each widget's colours ease to the new palette over
-# GLIDE seconds, starting SWEEP['delay'] seconds late. The Shell sets that delay from the widget's
-# height on the monitor, so the new palette washes down the desktop from the top widget to the
-# bottom one, and draws the sweeping line itself (Theme.sweep holds this process's timing).
-GLIDE = .6
-SWEEP = {'delay': 0.0}
+# A theme change does not snap: the new palette washes down the desktop (nightcity_wash.py).
+# While a wash runs, every Theme keeps the palette and shape it had before (`old`); the Shell
+# draws each widget once with each and mixes them along the moving front. Theme.wash holds the
+# timing, the same in every process: it starts LEAD seconds after theme.json was written.
+SWEEP = {'delay': 0.0}              # kept for older callers; the wash ignores it
 
 
 def ease(f):
@@ -86,17 +85,22 @@ def rgb(value):
 
 
 class Theme:
-    sweep = None                    # (start, end) of the current glide in this process
+    wash = None                     # (start, end) of the theme wash in this process, or None
+    live = []                       # every Theme in this process (weak references)
+    _ticking = False
 
     def __init__(self, namespace):
+        import weakref
         self.ns = namespace
         self.original = {k: namespace[k] for k in ROLES if k in namespace}
         self.t = None
         self.stamp = None
-        self.glide = None
+        self.old = None             # (colours, theme) from before the change, while a wash runs
+        self._swapped = None
+        Theme.live.append(weakref.ref(self))
         self.refresh()
         from gi.repository import GLib
-        GLib.timeout_add(500, self.poll)
+        GLib.timeout_add(250, self.poll)
 
     def refresh(self):
         path = Path(os.environ.get('NIGHTCITY_THEME_FILE', str(ROOT / 'theme.json')))
@@ -107,35 +111,57 @@ class Theme:
             t = validate(json.loads(path.read_text()))
         except (OSError, ValueError, KeyError, TypeError):
             return False  # Keep the last valid theme while a file is being edited.
-        first = self.t is None
+        first, before = self.t is None, self.t
         self.t, self.stamp = t, stamp
         target = {key: original if t['id'] == 'cyberpunk' else rgb(t[ROLES[key]])
                   for key, original in self.original.items()}
-        if first or os.environ.get('NIGHTCITY_NO_GLIDE'):
-            self.ns.update(target)
-            return True
-        start = time.time() + SWEEP['delay']
-        self.glide = (start, {k: self.ns[k] for k in target}, target)
-        Theme.sweep = (start, start + GLIDE)
-        from gi.repository import GLib
-        GLib.timeout_add(33, self.step)
+        if not first and not os.environ.get('NIGHTCITY_NO_GLIDE'):
+            from nightcity_wash import DUR, LEAD
+            start = stamp[1] / 1e9 + LEAD
+            if time.time() < start + DUR:            # noticed in time: wash from the old look
+                self.old = ({k: self.ns[k] for k in target}, before)
+                Theme.wash = (start, start + DUR)
+                Theme._tick_start()
+        self.ns.update(target)
         return True
 
-    def step(self):
-        """One frame of the glide; the colours every widget reads move a little closer."""
-        if not self.glide:
-            return False
-        start, old, new = self.glide
-        f = ease((time.time() - start) / GLIDE)
-        for k in new:
-            self.ns[k] = tuple(a + (b - a) * f for a, b in zip(old[k], new[k]))
+    @classmethod
+    def _tick_start(cls):
+        if not cls._ticking:
+            cls._ticking = True
+            from gi.repository import GLib
+            GLib.timeout_add(33, cls._tick)
+
+    @classmethod
+    def _tick(cls):
+        """~30 fps redraws while the wash runs; then the old looks are let go."""
         from gi.repository import Gtk
         for window in Gtk.Window.list_toplevels():
             window.queue_draw()
-        if f >= 1:
-            self.glide = None
-            return False
-        return True
+        if cls.wash and time.time() <= cls.wash[1] + .05:
+            return True
+        cls.wash, cls._ticking = None, False
+        for ref in cls.live:
+            th = ref()
+            if th:
+                th.old = None
+        return False
+
+    @classmethod
+    def swap(cls, old):
+        """Draw with the look from before the change (old=True), or back to the current one."""
+        for ref in cls.live:
+            th = ref()
+            if not th or not th.old:
+                continue
+            if old:
+                th._swapped = ({k: th.ns[k] for k in th.old[0]}, th.t)
+                th.ns.update(th.old[0])
+                th.t = th.old[1] or th.t
+            elif th._swapped:
+                th.ns.update(th._swapped[0])
+                th.t = th._swapped[1]
+                th._swapped = None
 
     def poll(self):
         if self.refresh():

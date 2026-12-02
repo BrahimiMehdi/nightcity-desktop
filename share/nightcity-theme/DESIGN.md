@@ -271,7 +271,7 @@ Every widget draws its controls from `nightcity_kit.py`, so the desktop reads as
 
 - **Music pulse**: the cava bass the HUD equaliser reads lights the widget border (1.5 px stroke plus a 10 px inner glow), redrawing only the border strips.
 - **Idle dimming**: after 3 minutes without input (X screensaver idle time) every widget fades to 40% over about 1.5 s and the shared frame grid (`Beat`) runs at a third of its rate; any input wakes them in about .3 s.
-- **Theme sweep**: a theme change no longer snaps. Each widget's colours glide to the new palette over .6 s, delayed by its height on the monitor, so the palette washes down the desktop, led by a thin line in the new accent. Set `NIGHTCITY_NO_GLIDE=1` to switch it off. The Conky HUD and calendar are not GTK and keep their restart-on-apply behaviour.
+- **Theme wash**: a theme change does not snap. The new palette seeps down the desktop like dye: for about 2.4 s every widget is drawn in both the old and the new theme and the two are mixed through a mask whose soft front (a 620 px band with a slowly drifting edge) travels from the top of the monitor to the bottom, measured in monitor pixels so it flows from one widget into the next. Above the front a widget is already the new theme, shape and typefaces included; nothing is drawn on top, no line, no glow. Every process starts the front a fixed .35 s after theme.json was written, so they stay in step without talking. `nightcity_wash.py` holds the timing and the mask; `NIGHTCITY_NO_GLIDE=1` switches it off. The Conky HUD and calendar are not GTK and keep their restart-on-apply behaviour.
 
 ### GitHub view
 
