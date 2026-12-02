@@ -1,0 +1,46 @@
+{
+  "id": "moss",
+  "name": "Moss",
+  "description": "Quiet Ghibli woods, sage leaves and warm woodland light.",
+  "accent": "#b4d29b",
+  "secondary": "#e4c597",
+  "background": "#18221c",
+  "text": "#eef2e4",
+  "muted": "#a8b8a3",
+  "warning": "#e8c473",
+  "active_fill": "#30402b",
+  "hover_fill": "#283329",
+  "corners": "round",
+  "radius": 14,
+  "opacity": 0.94,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/vg/wallhaven-vg8mo8.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/vg8mo8",
+        "author": "Original artist / Wallhaven uploader RevanLord",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/28/wallhaven-28l1rg.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.55,
+      "credit": {
+        "page": "https://wallhaven.cc/w/28l1rg",
+        "author": "Original artist / Wallhaven uploader kejsirajbek",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

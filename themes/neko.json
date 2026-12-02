@@ -1,0 +1,46 @@
+{
+  "id": "neko",
+  "name": "Neko",
+  "description": "Cats, warm cream and peach on soft plum; pillowy rounded corners.",
+  "accent": "#f5b8a4",
+  "secondary": "#d1b7f1",
+  "background": "#211925",
+  "text": "#f8edf4",
+  "muted": "#bca8ba",
+  "warning": "#f4ce89",
+  "active_fill": "#443044",
+  "hover_fill": "#322639",
+  "corners": "round",
+  "radius": 28,
+  "opacity": 0.94,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/p9/wallhaven-p9z9qm.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/p9z9qm",
+        "author": "https://www.pixiv.net/en/users/54867079 / Wallhaven uploader jrmnt",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/3q/wallhaven-3qok83.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.5,
+      "credit": {
+        "page": "https://wallhaven.cc/w/3qok83",
+        "author": "https://twitter.com/kuroneko_no_pei/status/1909902606690029913 / Wallhaven uploader Owl279",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

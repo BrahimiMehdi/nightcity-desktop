@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City RADIO PORT (Cyberpunk-style internet radio)
+PartOf=nightcity.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/nightcity-radio/nightcity-radio.py
+Restart=always
+RestartSec=3

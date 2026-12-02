@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City Neon Tabs dock
+PartOf=nightcity.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/nightcity-dock/nightcity-dock.py
+Restart=always
+RestartSec=3

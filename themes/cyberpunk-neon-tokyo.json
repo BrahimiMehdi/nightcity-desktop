@@ -1,0 +1,46 @@
+{
+  "id": "cyberpunk-neon-tokyo",
+  "name": "Cyberpunk · Neon Tokyo",
+  "description": "Hot magenta and electric cyan over a midnight-violet skyline.",
+  "accent": "#ff2fd0",
+  "secondary": "#19e3ff",
+  "background": "#100a1e",
+  "text": "#f0e8ff",
+  "muted": "#9b94aa",
+  "warning": "#ffe14d",
+  "active_fill": "#491349",
+  "hover_fill": "#280e30",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/ox/wallhaven-ox2wkp.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.6,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/ox2wkp",
+        "author": "artist per https://www.instagram.com/p/Borxx4LCHiF/ / Wallhaven uploader Tryple",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/15/61/4b/15614be40979b0b9db807979eaf56e0d.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.55,
+      "credit": {
+        "page": "https://www.pinterest.com/pin/324611085663361073/",
+        "author": "unknown (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "void-eclipse",
+  "name": "Void · Eclipse",
+  "description": "A black sun with a golden corona in ultraviolet space.",
+  "accent": "#ffc247",
+  "secondary": "#b78bff",
+  "background": "#08050f",
+  "text": "#efe8fa",
+  "muted": "#9792a1",
+  "warning": "#ffdf8a",
+  "active_fill": "#43321c",
+  "hover_fill": "#211815",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/pk/wallhaven-pkogxm.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/pkogxm",
+        "author": "BisBiswas (https://www.deviantart.com/bisbiswas) / Wallhaven uploader PR1M3GUTO",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/y8/wallhaven-y81157.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.3,
+      "credit": {
+        "page": "https://wallhaven.cc/w/y81157",
+        "author": "Boreal Studios / Wallhaven uploader Brunnopiccoli",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

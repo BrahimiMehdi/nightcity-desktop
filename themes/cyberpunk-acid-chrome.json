@@ -1,0 +1,46 @@
+{
+  "id": "cyberpunk-acid-chrome",
+  "name": "Cyberpunk · Acid Chrome",
+  "description": "Acid lime on gunmetal, brutalist slabs and a wireframe horizon.",
+  "accent": "#d7ff1f",
+  "secondary": "#00e5ff",
+  "background": "#0e1012",
+  "text": "#e8ece4",
+  "muted": "#959894",
+  "warning": "#ffb020",
+  "active_fill": "#3e4915",
+  "hover_fill": "#222813",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/xe/wallhaven-xe6ggz.png",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/xe6ggz",
+        "author": "Cyberpunk 2077 screenshot (CD Projekt Red) / Wallhaven uploader MeerXaab",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/af/1e/c5/af1ec5b59ab60a1d413e2f4bf90166c2.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.5,
+      "credit": {
+        "page": "https://www.pinterest.com/pin/1099582065811045996/",
+        "author": "unknown (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

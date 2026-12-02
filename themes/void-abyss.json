@@ -1,0 +1,46 @@
+{
+  "id": "void-abyss",
+  "name": "Void · Abyss",
+  "description": "A violet event horizon swallowing the stars.",
+  "accent": "#8f5bff",
+  "secondary": "#5ee0ff",
+  "background": "#0b0716",
+  "text": "#ece6ff",
+  "muted": "#9691a6",
+  "warning": "#ffc86b",
+  "active_fill": "#2b1b4e",
+  "hover_fill": "#180f2d",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/n6/wallhaven-n6emjw.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.42,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/n6emjw",
+        "author": "in3xplicit, \"DESTINY\" (https://www.deviantart.com/in3xplicit/art/DESTINY-QHD-280077385) / Wallhaven uploader benster",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/bb/81/6b/bb816bef01df74400b7df89ed769385b.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.35,
+      "credit": {
+        "page": "https://www.pinterest.com/pin/103723597664161435/",
+        "author": "unknown (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

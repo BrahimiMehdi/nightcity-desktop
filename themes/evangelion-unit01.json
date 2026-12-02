@@ -1,0 +1,46 @@
+{
+  "id": "evangelion-unit01",
+  "name": "Evangelion · Unit-01",
+  "description": "Unit-01 green on deep purple, with a warning-orange edge.",
+  "accent": "#9dff4a",
+  "secondary": "#9a5cff",
+  "background": "#120a1e",
+  "text": "#efe8fa",
+  "muted": "#9b94a6",
+  "warning": "#ff9f1c",
+  "active_fill": "#334529",
+  "hover_fill": "#202222",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/1k/wallhaven-1klxl3.png",
+      "brightness": 1.0,
+      "centering": [
+        0.55,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/1klxl3",
+        "author": "Maciej Kuciara / Wallhaven uploader xxychengd",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/73/11/21/73112149d1d7195bf08ad3fbd8ad2269.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.3,
+      "credit": {
+        "page": "https://www.pinterest.com/pin/313000242882102156/",
+        "author": "unknown (via Pinterest; the pin links to https://x.com/AI_CyberDreams, so likely AI-generated)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

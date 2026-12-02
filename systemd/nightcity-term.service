@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City TERMINAL (animated ASCII widget)
+PartOf=nightcity.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/nightcity-term/nightcity-term.py
+Restart=always
+RestartSec=3

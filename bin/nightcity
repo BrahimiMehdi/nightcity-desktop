@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+"""nightcity: run and theme the Night City desktop widgets.
+
+  nightcity start | stop | restart | status   the widgets (systemd user services)
+
+  nightcity theme                   open the theme picker window
+  nightcity theme list              list the installed themes
+  nightcity theme apply ID          switch to a theme (add --no-wallpaper to keep yours)
+  nightcity theme mode [MODE|next]  switch the mode (Night City, Clair Obscur) and keep the colours
+  nightcity theme studio [ID]       make or edit a theme in the Theme Studio
+  nightcity theme import FILE       add a theme file (JSON) to your themes
+  nightcity theme export ID FILE    write a theme to a file to share it
+
+  nightcity widgets [ARGS]          on/off/min/restore/scale/monitor/order (see `nightcity widgets help`)
+  nightcity wallpapers fetch        download every theme's wallpapers now instead of on first use
+  nightcity config export FILE      your whole setup (theme, themes, layout, widgets) in one JSON file
+  nightcity config import FILE      restore a setup exported with `config export`
+  nightcity doctor                  check that everything the widgets need is installed
+
+Files: ~/.config/nightcity (your settings and themes), ~/.local/share/nightcity-* (the code).
+"""
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+SHARE = Path.home() / '.local/share'
+THEME_DIR = SHARE / 'nightcity-theme'
+CONFIG = Path.home() / '.config/nightcity'
+sys.path.insert(0, str(THEME_DIR))
+PY = sys.executable or 'python3'
+SETTINGS = ('widgets.json', 'term.json', 'radio.json', 'led.json')
+
+
+def run(*cmd, check=False):
+    return subprocess.run(cmd, check=check).returncode
+
+
+def systemctl(*args):
+    return run('systemctl', '--user', *args)
+
+
+def switcher(*args):
+    return run(PY, str(THEME_DIR / 'switcher.py'), *args)
+
+
+def die(msg):
+    print(msg, file=sys.stderr)
+    sys.exit(1)
+
+
+def services(action):
+    if action in ('start', 'restart'):
+        systemctl('import-environment', 'DISPLAY', 'XAUTHORITY', 'DBUS_SESSION_BUS_ADDRESS')
+        return systemctl('restart', 'nightcity.target')
+    if action == 'stop':
+        return systemctl('stop', 'nightcity.target', 'nightcity-*.service')
+    return systemctl('list-units', '--no-pager', 'nightcity*')
+
+
+def theme(args):
+    if not args:
+        return switcher()
+    cmd, rest = args[0], args[1:]
+    if cmd == 'list':
+        return switcher('--list')
+    if cmd == 'apply':
+        if not rest:
+            die('usage: nightcity theme apply ID [--no-wallpaper]')
+        extra = ['--wallpaper', 'off'] if '--no-wallpaper' in rest else []
+        return switcher(rest[0], *extra)
+    if cmd == 'mode':
+        return switcher('--mode', rest[0] if rest else 'next')
+    if cmd == 'studio':
+        return run(PY, str(THEME_DIR / 'theme_studio.py'), *rest)
+    if cmd == 'import':
+        if not rest:
+            die('usage: nightcity theme import FILE')
+        from nightcity_theme import validate
+        try:
+            t = validate(json.loads(Path(rest[0]).expanduser().read_text()))
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            die('Not a valid theme file: %s' % e)
+        (CONFIG / 'themes').mkdir(parents=True, exist_ok=True)
+        out = CONFIG / 'themes' / ('%s.json' % t['id'])
+        out.write_text(json.dumps(t, indent=2, ensure_ascii=False) + '\n')
+        print('Imported %s as %s (nightcity theme apply %s)' % (t['name'], out.name, t['id']))
+        return 0
+    if cmd == 'export':
+        if len(rest) < 2:
+            die('usage: nightcity theme export ID FILE')
+        src = CONFIG / 'themes' / ('%s.json' % rest[0])
+        if not src.exists():
+            die('No theme %s (nightcity theme list)' % rest[0])
+        shutil.copyfile(src, Path(rest[1]).expanduser())
+        print('Wrote', rest[1])
+        return 0
+    die(__doc__)
+
+
+def wallpapers(args):
+    if args[:1] != ['fetch']:
+        die('usage: nightcity wallpapers fetch')
+    from wallpaper import records
+    failed = 0
+    for p in sorted((CONFIG / 'themes').glob('*.json')):
+        try:
+            t = json.loads(p.read_text())
+            if t.get('wallpapers'):
+                records(t)
+                print('ok   ', t['id'])
+        except Exception as e:                      # one dead link must not stop the others
+            failed += 1
+            print('fail ', p.stem, '-', e)
+    return 1 if failed else 0
+
+
+def config(args):
+    if len(args) < 2 or args[0] not in ('export', 'import'):
+        die('usage: nightcity config export|import FILE')
+    path = Path(args[1]).expanduser()
+    if args[0] == 'export':
+        bundle = {'format': 'nightcity-config/1', 'settings': {}, 'themes': {}}
+        for name in SETTINGS + ('theme.json',):
+            try:
+                bundle['settings'][name] = json.loads((CONFIG / name).read_text())
+            except (OSError, ValueError):
+                pass
+        for p in sorted((CONFIG / 'themes').glob('*.json')):
+            try:
+                bundle['themes'][p.stem] = json.loads(p.read_text())
+            except (OSError, ValueError):
+                pass
+        path.write_text(json.dumps(bundle, indent=2, ensure_ascii=False) + '\n')
+        print('Wrote %s: %d settings files, %d themes' % (path, len(bundle['settings']), len(bundle['themes'])))
+        return 0
+    try:
+        bundle = json.loads(path.read_text())
+        assert bundle.get('format') == 'nightcity-config/1'
+    except (OSError, ValueError, AssertionError):
+        die('Not a nightcity config export: %s' % path)
+    (CONFIG / 'themes').mkdir(parents=True, exist_ok=True)
+    for tid, t in bundle.get('themes', {}).items():
+        (CONFIG / 'themes' / ('%s.json' % tid)).write_text(json.dumps(t, indent=2, ensure_ascii=False) + '\n')
+    for name, data in bundle.get('settings', {}).items():
+        if name in SETTINGS:
+            (CONFIG / name).write_text(json.dumps(data, indent=2) + '\n')
+    active = bundle.get('settings', {}).get('theme.json', {})
+    print('Restored %d themes and %d settings files' % (len(bundle.get('themes', {})), len(bundle.get('settings', {}))))
+    if active.get('id'):
+        switcher(active['id'])
+        if active.get('vibe'):
+            switcher('--mode', active['vibe'])
+    return 0
+
+
+def doctor():
+    ok = True
+
+    def check(label, good, hint=''):
+        nonlocal ok
+        print(('  ok   ' if good else '  MISSING ') + label + ('' if good else '   -> ' + hint))
+        ok = ok and (good or not hint.startswith('required'))
+    print('Python modules')
+    for mod, hint in (('gi', 'required: python3-gi'), ('cairo', 'required: python3-cairo / python3-gi-cairo'),
+                      ('numpy', 'required: python3-numpy'), ('PIL', 'required: python3-pil')):
+        try:
+            __import__(mod)
+            check(mod, True)
+        except ImportError:
+            check(mod, False, hint)
+    try:
+        import gi
+        gi.require_version('Gst', '1.0')
+        check('GStreamer (radio)', True)
+    except (ImportError, ValueError):
+        check('GStreamer (radio)', False, 'optional: gir1.2-gstreamer-1.0 gstreamer1.0-plugins-good')
+    print('Programs')
+    for prog, hint in (('systemctl', 'required: systemd user session'), ('conky', 'optional: conky-all (HUD + calendar)'),
+                       ('cava', 'optional: cava (music visualiser and widget pulse)'), ('xrandr', 'required: x11-xserver-utils'),
+                       ('pactl', 'optional: pulseaudio-utils'), ('playerctl', 'optional: playerctl'),
+                       ('gh', 'optional: GitHub CLI for the GitHub view (then `gh auth login`)'),
+                       ('ffmpeg', 'optional: ffmpeg (video clips in the terminal)'),
+                       ('ddcutil', 'optional: ddcutil (monitor brightness sliders)')):
+        check(prog, bool(shutil.which(prog)), hint)
+    print('Fonts')
+    try:
+        fonts = subprocess.run(['fc-list', ':', 'family'], capture_output=True, text=True).stdout
+    except OSError:
+        fonts = ''
+    for fam in ('Rajdhani', 'Orbitron', 'JetBrainsMono Nerd Font', 'Cinzel', 'Playfair Display'):
+        check(fam, fam in fonts, 'run install.sh again (it installs the bundled fonts)')
+    print('Session')
+    check('X11 session', os.environ.get('XDG_SESSION_TYPE', 'x11') == 'x11', 'required: an X11 session (Wayland is not supported)')
+    check('settings folder', CONFIG.exists(), 'run install.sh')
+    return 0 if ok else 1
+
+
+def main():
+    a = sys.argv[1:]
+    if not a or a[0] in ('-h', '--help', 'help'):
+        print(__doc__)
+        return 0
+    cmd, rest = a[0], a[1:]
+    if cmd in ('start', 'stop', 'restart', 'status'):
+        return services(cmd)
+    if cmd == 'theme':
+        return theme(rest)
+    if cmd == 'widgets':
+        return run(PY, str(THEME_DIR / 'widgets.py'), *rest)
+    if cmd == 'wallpapers':
+        return wallpapers(rest)
+    if cmd == 'config':
+        return config(rest)
+    if cmd == 'doctor':
+        return doctor()
+    die(__doc__)
+
+
+if __name__ == '__main__':
+    sys.exit(main() or 0)

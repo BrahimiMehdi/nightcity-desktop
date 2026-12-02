@@ -1,0 +1,46 @@
+{
+  "id": "minecraft-end",
+  "name": "Minecraft · The End",
+  "description": "Obsidian pillars, end stone and portal violet. Square edges.",
+  "accent": "#d9e36b",
+  "secondary": "#b36bff",
+  "background": "#13101c",
+  "text": "#eeeaf5",
+  "muted": "#9b97a3",
+  "warning": "#ffc857",
+  "active_fill": "#43432f",
+  "hover_fill": "#272524",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/o3/wallhaven-o31p97.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/o31p97",
+        "author": "Mojang Studios (Minecraft Dungeons: Echoing Void key art) / Wallhaven uploader Konozettoda",
+        "license": "© Mojang AB / Microsoft; official wallpaper from minecraft.net, personal use"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/3d/be/5b/3dbe5b221f2c727839bc2d301503032b.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.45,
+      "credit": {
+        "page": "https://www.pinterest.com/pin/205758276722814407/",
+        "author": "unknown (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

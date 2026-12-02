@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City music deck (now playing + controls + spectrum)
+PartOf=nightcity.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/nightcity-deck/nightcity-deck.py
+Restart=always
+RestartSec=3

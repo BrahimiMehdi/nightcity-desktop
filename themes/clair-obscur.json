@@ -1,0 +1,46 @@
+{
+  "id": "clair-obscur",
+  "name": "Clair Obscur",
+  "description": "Expedition 33: gilt on black, lake red and ivory.",
+  "accent": "#d8b168",
+  "secondary": "#d4686c",
+  "background": "#0c0a09",
+  "text": "#efe6d4",
+  "muted": "#9c9080",
+  "warning": "#e98a4f",
+  "active_fill": "#3a2c16",
+  "hover_fill": "#211b12",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.9,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://store-images.s-microsoft.com/image/apps.34497.14322280443288156.36e7f1cd-07a6-4e2a-a35d-485380706ab1.e8f404c0-ee13-41c4-962d-b4d73f73f3cf",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://www.xbox.com/en-US/games/store/clair-obscur-expedition-33/9PPT8K6GQHRZ",
+        "author": "Sandfall Interactive / Kepler Interactive (official textless key art, Xbox Store)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://store-images.s-microsoft.com/image/apps.34497.14322280443288156.36e7f1cd-07a6-4e2a-a35d-485380706ab1.e8f404c0-ee13-41c4-962d-b4d73f73f3cf",
+      "brightness": 0.72,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.5,
+      "credit": {
+        "page": "https://www.xbox.com/en-US/games/store/clair-obscur-expedition-33/9PPT8K6GQHRZ",
+        "author": "Sandfall Interactive / Kepler Interactive (official textless key art, Xbox Store; centre 9:16 crop of the 3840x2160 original)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

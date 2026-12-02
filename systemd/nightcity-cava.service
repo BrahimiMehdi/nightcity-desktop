@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City cava feed for the conky visualizer
+PartOf=nightcity.target
+
+[Service]
+ExecStart=/bin/sh -c 'exec /usr/bin/cava -p %h/.config/cava/conky.conf | %h/.config/conky/cyberpunk/scripts/cava-bridge.py'
+Restart=always
+RestartSec=3

@@ -1,0 +1,46 @@
+{
+  "id": "matrix",
+  "name": "Matrix",
+  "description": "Phosphor green, deep black, crisp square edges.",
+  "accent": "#70ef9a",
+  "secondary": "#b6e389",
+  "background": "#09130d",
+  "text": "#e3f4e7",
+  "muted": "#97b19d",
+  "warning": "#f1d177",
+  "active_fill": "#143421",
+  "hover_fill": "#17281c",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.93,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/gp/wallhaven-gpv99d.png",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/gpv99d",
+        "author": "https://twitter.com/CivortArt / Wallhaven uploader jrmnt",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/28/wallhaven-285ow9.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.55,
+      "credit": {
+        "page": "https://wallhaven.cc/w/285ow9",
+        "author": "Original artist / Wallhaven uploader JustJon",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ukiyoe-great-wave",
+  "name": "Ukiyo-e · Great Wave",
+  "description": "Hokusai’s wave in cream, sea teal and vermilion on indigo.",
+  "accent": "#f0dcae",
+  "secondary": "#5fa8b8",
+  "background": "#0c1626",
+  "text": "#f3ecdc",
+  "muted": "#9b9b97",
+  "warning": "#e8553a",
+  "active_fill": "#434647",
+  "hover_fill": "#232a34",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/xl/wallhaven-xl77vl.jpg",
+      "brightness": 0.9,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/xl77vl",
+        "author": "unknown; after Hokusai / Wallhaven (uploader account deleted)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/15/d0/5e/15d05e1dd0309f58dfb92f7abe3c5a8b.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.35,
+      "credit": {
+        "page": "https://i.pinimg.com/originals/15/d0/5e/15d05e1dd0309f58dfb92f7abe3c5a8b.jpg (found on a Pinterest ideas page; pin not identified)",
+        "author": "unknown; after Hokusai, \"The Great Wave off Kanagawa\" (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

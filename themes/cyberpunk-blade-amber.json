@@ -1,0 +1,46 @@
+{
+  "id": "cyberpunk-blade-amber",
+  "name": "Cyberpunk · Blade Amber",
+  "description": "Rain-noir amber and teal through a sodium-lit fog.",
+  "accent": "#ff9d1f",
+  "secondary": "#21d4c8",
+  "background": "#0c1116",
+  "text": "#e9edf0",
+  "muted": "#95999d",
+  "warning": "#ffd166",
+  "active_fill": "#463318",
+  "hover_fill": "#241f17",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/wy/wallhaven-wy1lyr.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/wy1lyr",
+        "author": "unknown / Wallhaven uploader arg81",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/7j/wallhaven-7j91ee.png",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.4,
+      "credit": {
+        "page": "https://wallhaven.cc/w/7j91ee",
+        "author": "Idil Dursun (jarvinart, https://x.com/jarvinart) / Wallhaven uploader CartographerStorm",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

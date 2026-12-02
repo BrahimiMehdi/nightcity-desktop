@@ -1,0 +1,46 @@
+{
+  "id": "void-rift",
+  "name": "Void · Rift",
+  "description": "Reality torn open in magenta light.",
+  "accent": "#e040fb",
+  "secondary": "#7c8cff",
+  "background": "#160a24",
+  "text": "#f6e8ff",
+  "muted": "#a194ac",
+  "warning": "#ffd76b",
+  "active_fill": "#461758",
+  "hover_fill": "#2a0f3a",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/l8/wallhaven-l8v7kq.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/l8v7kq",
+        "author": "BisBiswas, \"Eclipse Night\" (https://www.deviantart.com/bisbiswas/art/Eclipse-Night-940180219) / Wallhaven uploader jrmnt",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/fd/28/78/fd2878f1d9fd049469be50134f818909.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.35,
+      "credit": {
+        "page": "https://www.pinterest.com/pin/584553226682980631/",
+        "author": "unknown (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

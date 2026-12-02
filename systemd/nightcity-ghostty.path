@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City: follow theme switches in Ghostty
+
+[Path]
+PathChanged=%h/.config/nightcity/theme.json
+
+[Install]
+WantedBy=default.target

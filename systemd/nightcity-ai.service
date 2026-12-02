@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City AI usage panel (Claude + Codex)
+PartOf=nightcity.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/nightcity-ai/nightcity-ai.py
+Restart=always
+RestartSec=3

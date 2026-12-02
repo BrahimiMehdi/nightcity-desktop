@@ -1,0 +1,46 @@
+{
+  "id": "nord",
+  "name": "Nord · Winter Anime",
+  "description": "Wintry anime scenery, frost blue, lavender and rounded slate surfaces.",
+  "accent": "#88c0d0",
+  "secondary": "#b9b2de",
+  "background": "#242933",
+  "text": "#eceff4",
+  "muted": "#a9b4c7",
+  "warning": "#ebcb8b",
+  "active_fill": "#303e4b",
+  "hover_fill": "#333d4c",
+  "corners": "round",
+  "radius": 18,
+  "opacity": 0.94,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/1k/wallhaven-1klodv.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/1klodv",
+        "author": "Original artist / Wallhaven uploader Stewbeef",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/j3/wallhaven-j3l3om.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.78,
+      "credit": {
+        "page": "https://wallhaven.cc/w/j3l3om",
+        "author": "Original artist / Wallhaven uploader zultan",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

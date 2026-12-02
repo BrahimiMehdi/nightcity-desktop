@@ -1,0 +1,51 @@
+{
+  "id": "grand-line",
+  "name": "Grand Line",
+  "description": "The night sea: straw-hat gold and sea cyan on deep ocean blue.",
+  "accent": "#f0b54a",
+  "secondary": "#4cb8dc",
+  "background": "#061520",
+  "text": "#e3ebf1",
+  "muted": "#4d6478",
+  "warning": "#f0b54a",
+  "active_fill": "#2f3128",
+  "hover_fill": "#192223",
+  "corners": "cut",
+  "radius": 16,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/72/wallhaven-72lej9.png",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/72lej9",
+        "author": "https://www.deviantart.com/ombobon/art/Keep-Sailing-One-Piece-580128477 / Wallhaven uploader t1khon",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/7d/7f/80/7d7f8081e8bb2b9d14699ebf6449353f.jpg",
+      "brightness": 0.88,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.6,
+      "credit": {
+        "page": "https://i.pinimg.com/originals/7d/7f/80/7d7f8081e8bb2b9d14699ebf6449353f.jpg",
+        "author": "Unknown (uncredited Red-Haired Shanks fan art, found on Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  },
+  "surface": "#0e2333",
+  "darker_background": "#040f18",
+  "darkest_background": "#02090f",
+  "red": "#e5533d",
+  "selection": "#16324a"
+}

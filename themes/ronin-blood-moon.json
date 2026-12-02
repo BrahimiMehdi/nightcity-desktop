@@ -1,0 +1,46 @@
+{
+  "id": "ronin-blood-moon",
+  "name": "Ronin · Blood Moon",
+  "description": "A lone samurai against a crimson sun, in ink black and lacquer gold.",
+  "accent": "#f03d4f",
+  "secondary": "#d8b46a",
+  "background": "#0f0a0b",
+  "text": "#f3e9e4",
+  "muted": "#9c9492",
+  "warning": "#ffb347",
+  "active_fill": "#45161b",
+  "hover_fill": "#260f12",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/rd/wallhaven-rdj8jj.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/rdj8jj",
+        "author": "unknown / Wallhaven (uploader account deleted)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/m9/wallhaven-m93zvm.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.35,
+      "credit": {
+        "page": "https://wallhaven.cc/w/m93zvm",
+        "author": "unknown / Wallhaven uploader SymbioteCoyote",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

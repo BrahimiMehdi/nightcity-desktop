@@ -1,0 +1,6 @@
+[Unit]
+Description=Night City: repaint Ghostty (colours + shaders) from the active preset
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/share/nightcity-theme/ghostty_theme.py

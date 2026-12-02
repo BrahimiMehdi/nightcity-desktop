@@ -1,0 +1,46 @@
+{
+  "id": "academia",
+  "name": "Dark Academia",
+  "description": "Candlelit libraries, aged leather, parchment and brass.",
+  "accent": "#d1ad73",
+  "secondary": "#a7ba95",
+  "background": "#171512",
+  "text": "#f1e6d3",
+  "muted": "#b2a48f",
+  "warning": "#edc382",
+  "active_fill": "#382d20",
+  "hover_fill": "#29251e",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.96,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/x8/wallhaven-x83z2l.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/x83z2l",
+        "author": "https://www.artstation.com/kevin_gnutzmans / Wallhaven uploader JustJon",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/k9/wallhaven-k9w9lm.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.25,
+      "credit": {
+        "page": "https://wallhaven.cc/w/k9w9lm",
+        "author": "Original artist / Wallhaven uploader alec",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

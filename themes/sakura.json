@@ -1,0 +1,46 @@
+{
+  "id": "sakura",
+  "name": "Sakura",
+  "description": "Cherry blossom anime scenery, rose petals and lavender dusk.",
+  "accent": "#f1aac6",
+  "secondary": "#c0b9ef",
+  "background": "#241c2c",
+  "text": "#f8edf6",
+  "muted": "#b5a4bd",
+  "warning": "#edc48c",
+  "active_fill": "#453043",
+  "hover_fill": "#33273c",
+  "corners": "round",
+  "radius": 20,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/yx/wallhaven-yxe85x.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/yxe85x",
+        "author": "https://pixiv.net / Wallhaven uploader Owl279",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/6o/wallhaven-6o7637.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.72,
+      "credit": {
+        "page": "https://wallhaven.cc/w/6o7637",
+        "author": "Original artist / Wallhaven uploader bugracoskun",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

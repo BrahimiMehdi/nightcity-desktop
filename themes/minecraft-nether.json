@@ -1,0 +1,17 @@
+{
+  "id": "minecraft-nether",
+  "name": "Minecraft · Nether",
+  "description": "Netherrack red, lava glow and glowstone. Square edges.",
+  "accent": "#ff7a1a",
+  "secondary": "#3fd0b0",
+  "background": "#2a0f10",
+  "text": "#f6e3d3",
+  "muted": "#a89289",
+  "warning": "#ffd23f",
+  "active_fill": "#5d2912",
+  "hover_fill": "#3f1a11",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": false
+}

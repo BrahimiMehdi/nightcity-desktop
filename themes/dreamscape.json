@@ -1,0 +1,46 @@
+{
+  "id": "dreamscape",
+  "name": "Dreamscape · Pastel Sky",
+  "description": "Periwinkle evenings and pink clouds over quiet power lines.",
+  "accent": "#a9b6ff",
+  "secondary": "#ff9ec4",
+  "background": "#171530",
+  "text": "#f0ecff",
+  "muted": "#9e9ab0",
+  "warning": "#ffd08a",
+  "active_fill": "#3a3c62",
+  "hover_fill": "#262545",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/dg/wallhaven-dgp9eg.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/dgp9eg",
+        "author": "Aenami (https://www.artstation.com/aenamiart)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/19/0d/56/190d56f7981e941877cdb6753c0235b8.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.45,
+      "credit": {
+        "page": "https://i.pinimg.com/originals/19/0d/56/190d56f7981e941877cdb6753c0235b8.jpg (found on a Pinterest ideas page; pin not identified)",
+        "author": "Aenami (signed; via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "hollow-knight",
+  "name": "Hollow Knight · Hallownest",
+  "description": "Pale soul-light and rain over the City of Tears.",
+  "accent": "#9fd0ff",
+  "secondary": "#b9a6ff",
+  "background": "#0a121e",
+  "text": "#e8f0fa",
+  "muted": "#949ca6",
+  "warning": "#ffd98a",
+  "active_fill": "#2e4054",
+  "hover_fill": "#192534",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/vp/wallhaven-vp53vm.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/vp53vm",
+        "author": "GamGyuls (https://x.com/Gam_Gyuls/status/1758876841782485405) / Wallhaven uploader Sahshame",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/6f/c4/7b/6fc47b2e428f8ed9a7e01607bae336f5.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.45,
+      "credit": {
+        "page": "https://www.pinterest.com/pin/859272803925063333/",
+        "author": "unknown (via Pinterest; the pin links to ilikewallpaper.net)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

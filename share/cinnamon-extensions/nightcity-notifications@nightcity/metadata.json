@@ -1,0 +1,6 @@
+{
+  "uuid": "nightcity-notifications@nightcity",
+  "name": "Night City notifications",
+  "description": "Gives every notification one fixed layout with the sending app's real icon, and groups the panel list per app. Colours come from the active theme.",
+  "cinnamon-version": ["6.0", "6.2", "6.4", "6.6"]
+}

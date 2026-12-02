@@ -1,0 +1,46 @@
+{
+  "id": "aurora-polar-night",
+  "name": "Aurora · Polar Night",
+  "description": "Mint aurora curtains over frozen peaks.",
+  "accent": "#2ef2b0",
+  "secondary": "#6aa8ff",
+  "background": "#08141a",
+  "text": "#e6f6f2",
+  "muted": "#92a0a0",
+  "warning": "#ffd36b",
+  "active_fill": "#11493e",
+  "hover_fill": "#0c2a29",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/ex/wallhaven-ex63rk.png",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/ex63rk",
+        "author": "Aenami (Alena Aenami) / Wallhaven uploader jrmnt",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/81/3f/09/813f09526b8d887b3d08cefcca8c1059.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.5,
+      "credit": {
+        "page": "https://i.pinimg.com/originals/81/3f/09/813f09526b8d887b3d08cefcca8c1059.jpg (found on a Pinterest ideas page; pin not identified)",
+        "author": "unknown (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

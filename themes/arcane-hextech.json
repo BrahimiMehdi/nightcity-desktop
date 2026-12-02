@@ -1,0 +1,46 @@
+{
+  "id": "arcane-hextech",
+  "name": "Arcane · Hextech",
+  "description": "Hextech blue and lamplight gold in the undercity.",
+  "accent": "#4fa3ff",
+  "secondary": "#f2b85c",
+  "background": "#0a0e1c",
+  "text": "#e8eefc",
+  "muted": "#9499a7",
+  "warning": "#ffcf70",
+  "active_fill": "#1b3252",
+  "hover_fill": "#111d33",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/y8/wallhaven-y899md.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/y899md",
+        "author": "GZG; Arcane (Riot Games) fan art / Wallhaven uploader Luiisgz",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/6d/wallhaven-6dzpw7.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.45,
+      "credit": {
+        "page": "https://wallhaven.cc/w/6dzpw7",
+        "author": "unknown; Jinx (Riot Games) fan art / Wallhaven (uploader account deleted)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

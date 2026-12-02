@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Night City widgets
+Comment=Starts the Night City user services (conky HUD, dock, AI usage panel)
+Exec=sh -c "sleep 6; systemctl --user import-environment DISPLAY XAUTHORITY DBUS_SESSION_BUS_ADDRESS; systemctl --user restart nightcity.target"
+X-GNOME-Autostart-enabled=true

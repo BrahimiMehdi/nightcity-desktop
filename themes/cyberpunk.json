@@ -1,0 +1,46 @@
+{
+  "id": "cyberpunk",
+  "name": "Cyberpunk",
+  "description": "Your original red and cyan, with cut corners.",
+  "accent": "#ff2a4d",
+  "secondary": "#2de2e6",
+  "background": "#0d0f1a",
+  "text": "#e6e9f2",
+  "muted": "#6b7089",
+  "warning": "#ffb84d",
+  "active_fill": "#1a0910",
+  "hover_fill": "#10121f",
+  "corners": "cut",
+  "radius": 16,
+  "opacity": 0.8,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/j3/wallhaven-j353oy.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/j353oy",
+        "author": "Original artist / Wallhaven uploader Highwind",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/ym/wallhaven-ymq2zl.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.62,
+      "credit": {
+        "page": "https://wallhaven.cc/w/ymq2zl",
+        "author": "https://unsplash.com/photos/t7w4NnjOwDk / Wallhaven uploader Todd",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dune-arrakis",
+  "name": "Dune · Arrakis",
+  "description": "Spice-orange dunes under a giant sun, with Fremen blue. Square edges.",
+  "accent": "#f2a23a",
+  "secondary": "#4aa8ff",
+  "background": "#17110b",
+  "text": "#f5ead8",
+  "muted": "#a1988a",
+  "warning": "#ffd166",
+  "active_fill": "#4c3416",
+  "hover_fill": "#2d2010",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/5g/wallhaven-5g8wv1.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/5g8wv1",
+        "author": "unknown; Dune fan art / Wallhaven uploader Galaxyrunner",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://i.pinimg.com/originals/65/d0/60/65d060d14acf6d0a6a7028c0ce2f7d34.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.3,
+      "credit": {
+        "page": "https://i.pinimg.com/originals/65/d0/60/65d060d14acf6d0a6a7028c0ce2f7d34.jpg (found on a Pinterest ideas page; pin not identified)",
+        "author": "unknown (via Pinterest)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

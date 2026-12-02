@@ -1,0 +1,46 @@
+{
+  "id": "noir-monochrome",
+  "name": "Noir · Monochrome",
+  "description": "Pure black and white: storm clouds and a gothic spire.",
+  "accent": "#f2f2f2",
+  "secondary": "#9aa0a6",
+  "background": "#0b0b0c",
+  "text": "#ededed",
+  "muted": "#979798",
+  "warning": "#d8b25a",
+  "active_fill": "#424243",
+  "hover_fill": "#222223",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/d6/wallhaven-d6o77l.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/d6o77l",
+        "author": "Jcurry (https://wallhaven.cc/user/Jcurry)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/9o/wallhaven-9o687w.png",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.35,
+      "credit": {
+        "page": "https://wallhaven.cc/w/9o687w",
+        "author": "unknown / Wallhaven uploader AisuWinds",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

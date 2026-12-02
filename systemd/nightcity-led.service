@@ -1,0 +1,10 @@
+[Unit]
+Description=Night City: keep the PC's LEDs on the active preset
+
+[Service]
+ExecStart=/usr/bin/python3 -u %h/.local/share/nightcity-theme/led.py --daemon
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

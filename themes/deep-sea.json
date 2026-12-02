@@ -1,0 +1,46 @@
+{
+  "id": "deep-sea",
+  "name": "Deep Sea · Bioluminescence",
+  "description": "Glowing jellyfish drifting through cyan and violet depths.",
+  "accent": "#29e0ff",
+  "secondary": "#c77dff",
+  "background": "#040d1c",
+  "text": "#e2f4ff",
+  "muted": "#8e9ca9",
+  "warning": "#ffd166",
+  "active_fill": "#0d4052",
+  "hover_fill": "#082233",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/ym/wallhaven-ymjrzx.png",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/ymjrzx",
+        "author": "pixiv illustration 64802715 (https://www.pixiv.net/artworks/64802715) / Wallhaven uploader spraayer",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/o5/wallhaven-o52lv7.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.5,
+      "credit": {
+        "page": "https://wallhaven.cc/w/o52lv7",
+        "author": "unknown; Genshin Impact fan art / Wallhaven uploader Inrro",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

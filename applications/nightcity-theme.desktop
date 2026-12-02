@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Night City Themes
+Comment=Pick a theme for the Night City widgets
+Exec=nightcity theme
+Icon=preferences-desktop-theme
+Categories=Settings;DesktopSettings;

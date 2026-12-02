@@ -1,0 +1,2 @@
+# Night City: let the logged-in user set the MSI Mystic Light LEDs (led.py).
+KERNEL=="hidraw*", ATTRS{idVendor}=="0db0", ATTRS{idProduct}=="0076", TAG+="uaccess"

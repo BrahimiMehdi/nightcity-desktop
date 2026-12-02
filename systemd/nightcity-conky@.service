@@ -1,0 +1,8 @@
+[Unit]
+Description=Night City conky: %i
+PartOf=nightcity.target
+
+[Service]
+ExecStart=/usr/bin/conky -q -c %h/.config/conky/cyberpunk/%i.conf
+Restart=always
+RestartSec=3

@@ -1,0 +1,46 @@
+{
+  "id": "ember",
+  "name": "Ember · Lantern Night",
+  "description": "Spirited Away lanterns, warm amber, vermilion and charcoal surfaces.",
+  "accent": "#ffb878",
+  "secondary": "#e8998a",
+  "background": "#251c1b",
+  "text": "#f4eadb",
+  "muted": "#b5a698",
+  "warning": "#f3cf78",
+  "active_fill": "#49302a",
+  "hover_fill": "#382925",
+  "corners": "round",
+  "radius": 12,
+  "opacity": 0.95,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/3l/wallhaven-3ldkoy.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/3ldkoy",
+        "author": "https://twitter.com/shuu_Illust/status/1876965799279366201 / Wallhaven uploader Owl279",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/vq/wallhaven-vqp7op.jpg",
+      "brightness": 0.95,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.62,
+      "credit": {
+        "page": "https://wallhaven.cc/w/vqp7op",
+        "author": "https://twitter.com/shuu_Illust/status/1614271495135694848 / Wallhaven uploader Owl279",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

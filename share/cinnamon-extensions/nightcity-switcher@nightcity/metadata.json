@@ -1,0 +1,6 @@
+{
+  "uuid": "nightcity-switcher@nightcity",
+  "name": "Night City big alt-tab previews",
+  "description": "Makes the classic alt-tab 'thumbnails' switcher show large live window previews.",
+  "cinnamon-version": ["6.0", "6.2", "6.4", "6.6"]
+}

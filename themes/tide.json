@@ -1,0 +1,46 @@
+{
+  "id": "tide",
+  "name": "Tide",
+  "description": "Anime seaside scenes, sea glass and pale sky on deep ocean blue.",
+  "accent": "#8ccee4",
+  "secondary": "#a7dfd0",
+  "background": "#12232e",
+  "text": "#e9f3f6",
+  "muted": "#9fb9c6",
+  "warning": "#ecc58d",
+  "active_fill": "#24404f",
+  "hover_fill": "#213440",
+  "corners": "round",
+  "radius": 22,
+  "opacity": 0.93,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/x6/wallhaven-x6128o.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/x6128o",
+        "author": "https://www.pixiv.net/artworks/69618131 / Wallhaven uploader mioo",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/8g/wallhaven-8g55y2.jpg",
+      "brightness": 0.92,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.66,
+      "credit": {
+        "page": "https://wallhaven.cc/w/8g55y2",
+        "author": "https://x.com/kuroneko_no_pei/status/1970775463237976085 / Wallhaven uploader MrFav",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

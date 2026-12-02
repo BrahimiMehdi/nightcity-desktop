@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Night City Theme Studio
+Comment=Make your own theme: colours, shape, wallpaper
+Exec=nightcity theme studio
+Icon=applications-graphics
+Categories=Settings;DesktopSettings;Graphics;

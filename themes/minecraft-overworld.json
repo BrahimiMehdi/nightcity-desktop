@@ -1,0 +1,32 @@
+{
+  "id": "minecraft-overworld",
+  "name": "Minecraft · Overworld",
+  "description": "Blocky sunset over grass, dirt and diamond ore. Square edges.",
+  "accent": "#5dbb3a",
+  "secondary": "#3fd7d0",
+  "background": "#1d1b18",
+  "text": "#ecebe4",
+  "muted": "#9d9c96",
+  "warning": "#f5c542",
+  "active_fill": "#2c4120",
+  "hover_fill": "#232b1b",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/ex/wallhaven-ex6zyl.png",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/ex6zyl",
+        "author": "unknown; Minecraft shader screenshot / Wallhaven uploader mc1122",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "firewatch-dusk",
+  "name": "Firewatch · Dusk",
+  "description": "Coral sunset over layered pines and a lookout tower.",
+  "accent": "#ff7a4d",
+  "secondary": "#ffc15e",
+  "background": "#1b1328",
+  "text": "#f6e9ee",
+  "muted": "#a398a3",
+  "warning": "#ffe08a",
+  "active_fill": "#522c31",
+  "hover_fill": "#321d2c",
+  "corners": "square",
+  "radius": 0,
+  "opacity": 0.92,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/49/wallhaven-498e2w.png",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/498e2w",
+        "author": "\"Lakeside Sunset\" (https://dribbble.com/shots/1828176-Lakeside-Sunset) / Wallhaven (uploader account deleted)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/g7/wallhaven-g7o3oe.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.45,
+      "credit": {
+        "page": "https://wallhaven.cc/w/g7o3oe",
+        "author": "Firewatch artwork (Campo Santo) / Wallhaven uploader ranisalt",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  }
+}

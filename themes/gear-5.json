@@ -1,0 +1,52 @@
+{
+  "id": "gear-5",
+  "name": "Gear 5",
+  "description": "Gear 5 under a gold moon: pure white on near-black, a touch of lavender.",
+  "accent": "#ffffff",
+  "secondary": "#c7b8f5",
+  "background": "#0c0b0e",
+  "text": "#efedf2",
+  "muted": "#5c5962",
+  "warning": "#e8c97a",
+  "active_fill": "#383739",
+  "hover_fill": "#1d1c1f",
+  "corners": "round",
+  "radius": 18,
+  "opacity": 0.94,
+  "auto_wallpaper": true,
+  "wallpapers": {
+    "landscape": {
+      "url": "https://w.wallhaven.cc/full/ly/wallhaven-ly2yg2.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "credit": {
+        "page": "https://wallhaven.cc/w/ly2yg2",
+        "author": "https://x.com/OPcom_info/status/2051317197562384413 / Wallhaven uploader Krizuuu (downscaled to 3840 wide)",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    },
+    "portrait": {
+      "url": "https://w.wallhaven.cc/full/y8/wallhaven-y8pl77.jpg",
+      "brightness": 1.0,
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "scrim": 0.35,
+      "credit": {
+        "page": "https://wallhaven.cc/w/y8pl77",
+        "author": "https://twitter.com/noonvincent/status/1509912364677746692 / Wallhaven uploader ranul",
+        "license": "Original owners retain rights; personal desktop wallpaper"
+      }
+    }
+  },
+  "surface": "#18171b",
+  "darker_background": "#08080a",
+  "darkest_background": "#050506",
+  "red": "#e0453a",
+  "selection": "#2b2930",
+  "led_secondary": "#ffffff"
+}
